@@ -1,0 +1,13 @@
+{
+  "docs_path": "/Users/liuyuning/Documents/GitHub/Projet_TAL/data/docs.jsonl",
+  "out_dir": "/Users/liuyuning/Documents/GitHub/Projet_TAL/index",
+  "lang": "en",
+  "remove_stopwords": false,
+  "keep_numbers": true,
+  "min_len": 2,
+  "text_fields": [
+    "title",
+    "abstract"
+  ],
+  "compute_norms": false
+}
